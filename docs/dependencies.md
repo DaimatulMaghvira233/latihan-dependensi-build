@@ -3,7 +3,7 @@
 | Paket | Versi | Alasan |
 |---|---|---|
 | express | 4.22.3 (exact) | Framework HTTP minimalis untuk server |
-| lodash | 4.17.21 (exact) | Utilitas koleksi data |
+| lodash | 4.18.1 (exact) | Utilitas koleksi data |
 
 ## Prosedur update
 1. Jalankan npm audit dan npm outdated.
